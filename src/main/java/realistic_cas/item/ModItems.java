@@ -3,10 +3,14 @@ package realistic_cas.item;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import realistic_cas.RealisticCAS;
 import realistic_cas.util.BombType;
+
+import java.util.function.Function;
 
 /**
  * Registers all mod items
@@ -14,23 +18,23 @@ import realistic_cas.util.BombType;
 public class ModItems {
     // Laser Designators
     public static final Item LLDR = register("lldr",
-        new LaserDesignatorItem(new Item.Properties().stacksTo(1), LaserDesignatorType.LLDR));
+        properties -> new LaserDesignatorItem(properties.stacksTo(1), LaserDesignatorType.LLDR));
     public static final Item LLDR_2H = register("lldr_2h",
-        new LaserDesignatorItem(new Item.Properties().stacksTo(1), LaserDesignatorType.LLDR_2H));
+        properties -> new LaserDesignatorItem(properties.stacksTo(1), LaserDesignatorType.LLDR_2H));
     public static final Item GLTD_II = register("gltd_ii",
-        new LaserDesignatorItem(new Item.Properties().stacksTo(1), LaserDesignatorType.GLTD_II));
+        properties -> new LaserDesignatorItem(properties.stacksTo(1), LaserDesignatorType.GLTD_II));
     public static final Item GLTD_III = register("gltd_iii",
-        new LaserDesignatorItem(new Item.Properties().stacksTo(1), LaserDesignatorType.GLTD_III));
+        properties -> new LaserDesignatorItem(properties.stacksTo(1), LaserDesignatorType.GLTD_III));
     public static final Item JTAC_LTD = register("jtac_ltd",
-        new LaserDesignatorItem(new Item.Properties().stacksTo(1), LaserDesignatorType.JTAC_LTD));
+        properties -> new LaserDesignatorItem(properties.stacksTo(1), LaserDesignatorType.JTAC_LTD));
 
     // Coordinate Designator
     public static final Item COORDINATE_DESIGNATOR = register("coordinate_designator",
-        new CoordinateDesignatorItem(new Item.Properties().stacksTo(1)));
+        properties -> new CoordinateDesignatorItem(properties.stacksTo(1)));
 
     // Radio
     public static final Item RADIO = register("radio",
-        new RadioItem(new Item.Properties().stacksTo(1)));
+        properties -> new RadioItem(properties.stacksTo(1)));
 
     // Bombs - Register all GBU types
     public static final Item BOMB_GBU_2 = registerBomb(BombType.GBU_2);
@@ -53,12 +57,14 @@ public class ModItems {
     public static final Item BOMB_GBU_64 = registerBomb(BombType.GBU_64);
     public static final Item BOMB_GBU_72 = registerBomb(BombType.GBU_72);
 
-    private static Item register(String id, Item item) {
+    private static Item register(String id, Function<Item.Properties, Item> itemFactory) {
+        ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, RealisticCAS.id(id));
+        Item item = itemFactory.apply(new Item.Properties().setId(itemKey));
         return Registry.register(BuiltInRegistries.ITEM, RealisticCAS.id(id), item);
     }
 
     private static Item registerBomb(BombType type) {
-        return register(type.getId(), new BombItem(new Item.Properties().stacksTo(1), type));
+        return register(type.getId(), properties -> new BombItem(properties.stacksTo(1), type));
     }
 
     public static void register() {

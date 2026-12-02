@@ -2,6 +2,8 @@ package realistic_cas.block;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import realistic_cas.RealisticCAS;
 import realistic_cas.util.BombType;
@@ -18,10 +20,12 @@ public class ModBlocks {
     // Register all bomb blocks
     static {
         for (BombType type : BombType.values()) {
-            Block block = new BombBlock(type);
+            var id = RealisticCAS.id(type.getId() + "_block");
+            var key = ResourceKey.create(Registries.BLOCK, id);
+            Block block = new BombBlock(type, key);
             BOMB_BLOCKS.put(type, Registry.register(
                 BuiltInRegistries.BLOCK,
-                RealisticCAS.id(type.getId() + "_block"),
+                id,
                 block
             ));
         }

@@ -3,6 +3,7 @@ package realistic_cas.block;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -29,8 +30,9 @@ public class BombBlock extends BaseEntityBlock {
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     private final BombType bombType;
 
-    public BombBlock(BombType bombType) {
+    public BombBlock(BombType bombType, ResourceKey<Block> key) {
         super(Properties.of()
+            .setId(key)
             .strength(2.0f)
             .noOcclusion()
             .sound(SoundType.METAL));
