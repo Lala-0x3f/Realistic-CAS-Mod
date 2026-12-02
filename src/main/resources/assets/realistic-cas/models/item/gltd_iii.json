@@ -1,0 +1,214 @@
+{
+  "credit": "Realistic CAS Mod - Blockbench Model",
+  "parent": "minecraft:item/handheld",
+  "texture_size": [16, 16],
+  "textures": {
+    "layer0": "realistic-cas:item/gltd_iii",
+    "particle": "realistic-cas:item/gltd_iii"
+  },
+  "elements": [
+    {
+      "name": "main_body",
+      "from": [5, 4.5, 3],
+      "to": [11, 12, 13],
+      "faces": {
+        "north": {"uv": [0, 0, 6, 7.5], "texture": "#layer0"},
+        "east": {"uv": [0, 0, 10, 7.5], "texture": "#layer0"},
+        "south": {"uv": [0, 0, 6, 7.5], "texture": "#layer0"},
+        "west": {"uv": [0, 0, 10, 7.5], "texture": "#layer0"},
+        "up": {"uv": [0, 0, 6, 10], "texture": "#layer0"},
+        "down": {"uv": [0, 0, 6, 10], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "lens_housing",
+      "from": [5.5, 6, 0.5],
+      "to": [10.5, 10.5, 3],
+      "faces": {
+        "north": {"uv": [6, 0, 11, 4.5], "texture": "#layer0"},
+        "east": {"uv": [6, 0, 8.5, 4.5], "texture": "#layer0"},
+        "south": {"uv": [6, 0, 11, 4.5], "texture": "#layer0"},
+        "west": {"uv": [6, 0, 8.5, 4.5], "texture": "#layer0"},
+        "up": {"uv": [6, 0, 11, 2.5], "texture": "#layer0"},
+        "down": {"uv": [6, 0, 11, 2.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "lens_glass",
+      "from": [6, 6.5, 0],
+      "to": [10, 10, 0.5],
+      "faces": {
+        "north": {"uv": [11, 0, 15, 3.5], "texture": "#layer0"},
+        "east": {"uv": [11, 0, 11.5, 3.5], "texture": "#layer0"},
+        "west": {"uv": [11, 0, 11.5, 3.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "mount_base",
+      "from": [6.5, 3.5, 6.5],
+      "to": [9.5, 4.5, 9.5],
+      "faces": {
+        "north": {"uv": [0, 8, 3, 9], "texture": "#layer0"},
+        "east": {"uv": [0, 8, 3, 9], "texture": "#layer0"},
+        "south": {"uv": [0, 8, 3, 9], "texture": "#layer0"},
+        "west": {"uv": [0, 8, 3, 9], "texture": "#layer0"},
+        "up": {"uv": [0, 8, 3, 11], "texture": "#layer0"},
+        "down": {"uv": [0, 8, 3, 11], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "mount_swivel",
+      "from": [7, 4, 7],
+      "to": [9, 5, 9],
+      "faces": {
+        "north": {"uv": [3, 8, 5, 9], "texture": "#layer0"},
+        "east": {"uv": [3, 8, 5, 9], "texture": "#layer0"},
+        "south": {"uv": [3, 8, 5, 9], "texture": "#layer0"},
+        "west": {"uv": [3, 8, 5, 9], "texture": "#layer0"},
+        "up": {"uv": [3, 8, 5, 10], "texture": "#layer0"},
+        "down": {"uv": [3, 8, 5, 10], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "control_panel",
+      "from": [11, 6.5, 5],
+      "to": [11.5, 10.5, 11],
+      "faces": {
+        "north": {"uv": [6, 8, 6.5, 12], "texture": "#layer0"},
+        "east": {"uv": [6, 8, 12, 12], "texture": "#layer0"},
+        "south": {"uv": [6, 8, 6.5, 12], "texture": "#layer0"},
+        "up": {"uv": [6, 8, 6.5, 14], "texture": "#layer0"},
+        "down": {"uv": [6, 8, 6.5, 14], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "display_screen",
+      "from": [11, 8, 6.5],
+      "to": [11.5, 9.5, 9.5],
+      "faces": {
+        "east": {"uv": [12, 8, 15, 9.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "viewfinder",
+      "from": [6, 11, 10.5],
+      "to": [10, 13, 12],
+      "faces": {
+        "north": {"uv": [0, 12, 4, 14], "texture": "#layer0"},
+        "east": {"uv": [0, 12, 1.5, 14], "texture": "#layer0"},
+        "south": {"uv": [0, 12, 4, 14], "texture": "#layer0"},
+        "west": {"uv": [0, 12, 1.5, 14], "texture": "#layer0"},
+        "up": {"uv": [0, 12, 4, 13.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_leg_1",
+      "from": [7.5, 0, 7.5],
+      "to": [8.5, 4, 8.5],
+      "rotation": {"angle": 0, "axis": "y", "origin": [8, 2, 8]},
+      "faces": {
+        "north": {"uv": [12, 0, 13, 4], "texture": "#layer0"},
+        "east": {"uv": [12, 0, 13, 4], "texture": "#layer0"},
+        "south": {"uv": [12, 0, 13, 4], "texture": "#layer0"},
+        "west": {"uv": [12, 0, 13, 4], "texture": "#layer0"},
+        "down": {"uv": [12, 0, 13, 1], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_leg_2",
+      "from": [7.5, 0, 7.5],
+      "to": [8.5, 4, 8.5],
+      "rotation": {"angle": 120, "axis": "y", "origin": [8, 2, 8]},
+      "faces": {
+        "north": {"uv": [13, 0, 14, 4], "texture": "#layer0"},
+        "east": {"uv": [13, 0, 14, 4], "texture": "#layer0"},
+        "south": {"uv": [13, 0, 14, 4], "texture": "#layer0"},
+        "west": {"uv": [13, 0, 14, 4], "texture": "#layer0"},
+        "down": {"uv": [13, 0, 14, 1], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_leg_3",
+      "from": [7.5, 0, 7.5],
+      "to": [8.5, 4, 8.5],
+      "rotation": {"angle": 240, "axis": "y", "origin": [8, 2, 8]},
+      "faces": {
+        "north": {"uv": [14, 0, 15, 4], "texture": "#layer0"},
+        "east": {"uv": [14, 0, 15, 4], "texture": "#layer0"},
+        "south": {"uv": [14, 0, 15, 4], "texture": "#layer0"},
+        "west": {"uv": [14, 0, 15, 4], "texture": "#layer0"},
+        "down": {"uv": [14, 0, 15, 1], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_foot_1",
+      "from": [7, 0, 7],
+      "to": [9, 0.5, 9],
+      "rotation": {"angle": 0, "axis": "y", "origin": [8, 2, 8]},
+      "faces": {
+        "north": {"uv": [4, 12, 6, 12.5], "texture": "#layer0"},
+        "east": {"uv": [4, 12, 6, 12.5], "texture": "#layer0"},
+        "south": {"uv": [4, 12, 6, 12.5], "texture": "#layer0"},
+        "west": {"uv": [4, 12, 6, 12.5], "texture": "#layer0"},
+        "down": {"uv": [4, 12, 6, 14], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_foot_2",
+      "from": [7, 0, 7],
+      "to": [9, 0.5, 9],
+      "rotation": {"angle": 120, "axis": "y", "origin": [8, 2, 8]},
+      "faces": {
+        "north": {"uv": [6, 12, 8, 12.5], "texture": "#layer0"},
+        "east": {"uv": [6, 12, 8, 12.5], "texture": "#layer0"},
+        "south": {"uv": [6, 12, 8, 12.5], "texture": "#layer0"},
+        "west": {"uv": [6, 12, 8, 12.5], "texture": "#layer0"},
+        "down": {"uv": [6, 12, 8, 14], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_foot_3",
+      "from": [7, 0, 7],
+      "to": [9, 0.5, 9],
+      "rotation": {"angle": 240, "axis": "y", "origin": [8, 2, 8]},
+      "faces": {
+        "north": {"uv": [8, 12, 10, 12.5], "texture": "#layer0"},
+        "east": {"uv": [8, 12, 10, 12.5], "texture": "#layer0"},
+        "south": {"uv": [8, 12, 10, 12.5], "texture": "#layer0"},
+        "west": {"uv": [8, 12, 10, 12.5], "texture": "#layer0"},
+        "down": {"uv": [8, 12, 10, 14], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "antenna_stub",
+      "from": [7.5, 12, 7],
+      "to": [8.5, 13.5, 8],
+      "faces": {
+        "north": {"uv": [15, 4, 16, 5.5], "texture": "#layer0"},
+        "east": {"uv": [15, 4, 16, 5.5], "texture": "#layer0"},
+        "south": {"uv": [15, 4, 16, 5.5], "texture": "#layer0"},
+        "west": {"uv": [15, 4, 16, 5.5], "texture": "#layer0"},
+        "up": {"uv": [15, 4, 16, 5], "texture": "#layer0"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, 90, 0],
+      "translation": [0, 4, 2],
+      "scale": [0.7, 0.7, 0.7]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1, 2, 0],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "gui": {
+      "rotation": [30, 45, 0],
+      "scale": [0.9, 0.9, 0.9]
+    },
+    "ground": {
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

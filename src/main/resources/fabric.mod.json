@@ -3,13 +3,12 @@
 	"id": "realistic-cas",
 	"version": "${version}",
 	"name": "Realistic CAS",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Realistic Close Air Support mod featuring laser designators, GPS targeting, and authentic GBU-series guided munitions",
 	"authors": [
-		"Me!"
+		"Lala-0x3f"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Lala-0x3f/Realistic-CAS-Mod"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/realistic-cas/icon.png",

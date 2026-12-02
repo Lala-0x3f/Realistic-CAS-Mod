@@ -1,0 +1,232 @@
+{
+  "credit": "Realistic CAS Mod - Blockbench Model",
+  "parent": "minecraft:item/handheld",
+  "texture_size": [16, 16],
+  "textures": {
+    "layer0": "realistic-cas:item/jtac_ltd",
+    "particle": "realistic-cas:item/jtac_ltd"
+  },
+  "elements": [
+    {
+      "name": "main_body",
+      "from": [4.5, 5, 2.5],
+      "to": [11.5, 13, 13.5],
+      "faces": {
+        "north": {"uv": [0, 0, 7, 8], "texture": "#layer0"},
+        "east": {"uv": [0, 0, 11, 8], "texture": "#layer0"},
+        "south": {"uv": [0, 0, 7, 8], "texture": "#layer0"},
+        "west": {"uv": [0, 0, 11, 8], "texture": "#layer0"},
+        "up": {"uv": [0, 0, 7, 11], "texture": "#layer0"},
+        "down": {"uv": [0, 0, 7, 11], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "lens_housing",
+      "from": [5.5, 6.5, 0],
+      "to": [10.5, 11.5, 2.5],
+      "faces": {
+        "north": {"uv": [7, 0, 12, 5], "texture": "#layer0"},
+        "east": {"uv": [7, 0, 9.5, 5], "texture": "#layer0"},
+        "south": {"uv": [7, 0, 12, 5], "texture": "#layer0"},
+        "west": {"uv": [7, 0, 9.5, 5], "texture": "#layer0"},
+        "up": {"uv": [7, 0, 12, 2.5], "texture": "#layer0"},
+        "down": {"uv": [7, 0, 12, 2.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "lens_glass",
+      "from": [6, 7, -0.5],
+      "to": [10, 11, 0],
+      "faces": {
+        "north": {"uv": [12, 0, 16, 4], "texture": "#layer0"},
+        "east": {"uv": [12, 0, 12.5, 4], "texture": "#layer0"},
+        "west": {"uv": [12, 0, 12.5, 4], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "lens_focus_ring",
+      "from": [5.5, 6.5, 2],
+      "to": [10.5, 11.5, 2.5],
+      "faces": {
+        "north": {"uv": [0, 8, 5, 13], "texture": "#layer0"},
+        "east": {"uv": [0, 8, 0.5, 13], "texture": "#layer0"},
+        "south": {"uv": [0, 8, 5, 13], "texture": "#layer0"},
+        "west": {"uv": [0, 8, 0.5, 13], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "mount_base",
+      "from": [6, 4, 6],
+      "to": [10, 5, 10],
+      "faces": {
+        "north": {"uv": [5, 8, 9, 9], "texture": "#layer0"},
+        "east": {"uv": [5, 8, 9, 9], "texture": "#layer0"},
+        "south": {"uv": [5, 8, 9, 9], "texture": "#layer0"},
+        "west": {"uv": [5, 8, 9, 9], "texture": "#layer0"},
+        "up": {"uv": [5, 8, 9, 12], "texture": "#layer0"},
+        "down": {"uv": [5, 8, 9, 12], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "mount_swivel",
+      "from": [6.5, 4.5, 6.5],
+      "to": [9.5, 5.5, 9.5],
+      "faces": {
+        "north": {"uv": [9, 8, 12, 9], "texture": "#layer0"},
+        "east": {"uv": [9, 8, 12, 9], "texture": "#layer0"},
+        "south": {"uv": [9, 8, 12, 9], "texture": "#layer0"},
+        "west": {"uv": [9, 8, 12, 9], "texture": "#layer0"},
+        "up": {"uv": [9, 8, 12, 11], "texture": "#layer0"},
+        "down": {"uv": [9, 8, 12, 11], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "control_panel_main",
+      "from": [11.5, 7, 4.5],
+      "to": [12, 11.5, 11.5],
+      "faces": {
+        "north": {"uv": [12, 4, 12.5, 8.5], "texture": "#layer0"},
+        "east": {"uv": [12, 4, 15.5, 8.5], "texture": "#layer0"},
+        "south": {"uv": [12, 4, 12.5, 8.5], "texture": "#layer0"},
+        "up": {"uv": [12, 4, 12.5, 11.5], "texture": "#layer0"},
+        "down": {"uv": [12, 4, 12.5, 11.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "digital_display",
+      "from": [11.5, 9, 6],
+      "to": [12.5, 10.5, 10],
+      "faces": {
+        "east": {"uv": [0, 13, 4, 14.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "control_buttons",
+      "from": [11.5, 7.5, 7],
+      "to": [12.5, 8.5, 9],
+      "faces": {
+        "east": {"uv": [4, 13, 6, 14], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "viewfinder_main",
+      "from": [5.5, 12, 11],
+      "to": [10.5, 14.5, 12.5],
+      "faces": {
+        "north": {"uv": [6, 13, 11, 15.5], "texture": "#layer0"},
+        "east": {"uv": [6, 13, 7.5, 15.5], "texture": "#layer0"},
+        "south": {"uv": [6, 13, 11, 15.5], "texture": "#layer0"},
+        "west": {"uv": [6, 13, 7.5, 15.5], "texture": "#layer0"},
+        "up": {"uv": [6, 13, 11, 14.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "viewfinder_eyepiece",
+      "from": [6.5, 12.5, 12.5],
+      "to": [9.5, 14, 13],
+      "faces": {
+        "east": {"uv": [11, 13, 11.5, 14.5], "texture": "#layer0"},
+        "south": {"uv": [11, 13, 14, 14.5], "texture": "#layer0"},
+        "west": {"uv": [11, 13, 11.5, 14.5], "texture": "#layer0"},
+        "up": {"uv": [11, 13, 14, 13.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_leg_1",
+      "from": [7.5, 0, 7.5],
+      "to": [8.5, 4.5, 8.5],
+      "rotation": {"angle": 0, "axis": "y", "origin": [8, 2.25, 8]},
+      "faces": {
+        "north": {"uv": [14, 8, 15, 12.5], "texture": "#layer0"},
+        "east": {"uv": [14, 8, 15, 12.5], "texture": "#layer0"},
+        "south": {"uv": [14, 8, 15, 12.5], "texture": "#layer0"},
+        "west": {"uv": [14, 8, 15, 12.5], "texture": "#layer0"},
+        "down": {"uv": [14, 8, 15, 9], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_leg_2",
+      "from": [7.5, 0, 7.5],
+      "to": [8.5, 4.5, 8.5],
+      "rotation": {"angle": 120, "axis": "y", "origin": [8, 2.25, 8]},
+      "faces": {
+        "north": {"uv": [15, 8, 16, 12.5], "texture": "#layer0"},
+        "east": {"uv": [15, 8, 16, 12.5], "texture": "#layer0"},
+        "south": {"uv": [15, 8, 16, 12.5], "texture": "#layer0"},
+        "west": {"uv": [15, 8, 16, 12.5], "texture": "#layer0"},
+        "down": {"uv": [15, 8, 16, 9], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_leg_3",
+      "from": [7.5, 0, 7.5],
+      "to": [8.5, 4.5, 8.5],
+      "rotation": {"angle": 240, "axis": "y", "origin": [8, 2.25, 8]},
+      "faces": {
+        "north": {"uv": [14, 12.5, 15, 16], "texture": "#layer0"},
+        "east": {"uv": [14, 12.5, 15, 16], "texture": "#layer0"},
+        "south": {"uv": [14, 12.5, 15, 16], "texture": "#layer0"},
+        "west": {"uv": [14, 12.5, 15, 16], "texture": "#layer0"},
+        "down": {"uv": [14, 12.5, 15, 13.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_foot_1",
+      "from": [6.5, 0, 6.5],
+      "to": [9.5, 0.5, 9.5],
+      "rotation": {"angle": 0, "axis": "y", "origin": [8, 2.25, 8]},
+      "faces": {
+        "north": {"uv": [11, 15, 14, 15.5], "texture": "#layer0"},
+        "east": {"uv": [11, 15, 14, 15.5], "texture": "#layer0"},
+        "south": {"uv": [11, 15, 14, 15.5], "texture": "#layer0"},
+        "west": {"uv": [11, 15, 14, 15.5], "texture": "#layer0"},
+        "down": {"uv": [11, 15, 14, 16], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_foot_2",
+      "from": [6.5, 0, 6.5],
+      "to": [9.5, 0.5, 9.5],
+      "rotation": {"angle": 120, "axis": "y", "origin": [8, 2.25, 8]},
+      "faces": {
+        "north": {"uv": [14, 15, 15, 15.5], "texture": "#layer0"},
+        "east": {"uv": [14, 15, 15, 15.5], "texture": "#layer0"},
+        "south": {"uv": [14, 15, 15, 15.5], "texture": "#layer0"},
+        "west": {"uv": [14, 15, 15, 15.5], "texture": "#layer0"},
+        "down": {"uv": [14, 15, 15, 16], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "tripod_foot_3",
+      "from": [6.5, 0, 6.5],
+      "to": [9.5, 0.5, 9.5],
+      "rotation": {"angle": 240, "axis": "y", "origin": [8, 2.25, 8]},
+      "faces": {
+        "north": {"uv": [15, 15, 16, 15.5], "texture": "#layer0"},
+        "east": {"uv": [15, 15, 16, 15.5], "texture": "#layer0"},
+        "south": {"uv": [15, 15, 16, 15.5], "texture": "#layer0"},
+        "west": {"uv": [15, 15, 16, 15.5], "texture": "#layer0"},
+        "down": {"uv": [15, 15, 16, 16], "texture": "#layer0"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, 90, 0],
+      "translation": [0, 4, 2],
+      "scale": [0.7, 0.7, 0.7]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1, 2, 0],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "gui": {
+      "rotation": [30, 45, 0],
+      "scale": [0.9, 0.9, 0.9]
+    },
+    "ground": {
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

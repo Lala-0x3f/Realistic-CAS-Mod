@@ -1,0 +1,122 @@
+{
+  "credit": "Realistic CAS Mod - Blockbench Model",
+  "parent": "minecraft:item/handheld",
+  "texture_size": [16, 16],
+  "textures": {
+    "layer0": "realistic-cas:item/coordinate_designator",
+    "particle": "realistic-cas:item/coordinate_designator"
+  },
+  "elements": [
+    {
+      "name": "body",
+      "from": [6, 1, 4],
+      "to": [10, 9, 12],
+      "faces": {
+        "north": {"uv": [0, 0, 4, 8], "texture": "#layer0"},
+        "east": {"uv": [0, 0, 8, 8], "texture": "#layer0"},
+        "south": {"uv": [0, 0, 4, 8], "texture": "#layer0"},
+        "west": {"uv": [0, 0, 8, 8], "texture": "#layer0"},
+        "up": {"uv": [0, 0, 4, 8], "texture": "#layer0"},
+        "down": {"uv": [0, 0, 4, 8], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "screen",
+      "from": [6, 3, 3.5],
+      "to": [10, 8, 4],
+      "faces": {
+        "north": {"uv": [4, 0, 8, 5], "texture": "#layer0"},
+        "east": {"uv": [4, 0, 4.5, 5], "texture": "#layer0"},
+        "west": {"uv": [4, 0, 4.5, 5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "screen_bezel",
+      "from": [5.5, 2.5, 3.75],
+      "to": [10.5, 8.5, 4],
+      "faces": {
+        "north": {"uv": [8, 0, 13, 6], "texture": "#layer0"},
+        "east": {"uv": [8, 0, 8.25, 6], "texture": "#layer0"},
+        "west": {"uv": [8, 0, 8.25, 6], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "button_1",
+      "from": [6.5, 1, 3.5],
+      "to": [7.5, 2, 4],
+      "faces": {
+        "north": {"uv": [13, 0, 14, 1], "texture": "#layer0"},
+        "east": {"uv": [13, 0, 13.5, 1], "texture": "#layer0"},
+        "south": {"uv": [13, 0, 14, 1], "texture": "#layer0"},
+        "west": {"uv": [13, 0, 13.5, 1], "texture": "#layer0"},
+        "down": {"uv": [13, 0, 14, 0.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "button_2",
+      "from": [8.5, 1, 3.5],
+      "to": [9.5, 2, 4],
+      "faces": {
+        "north": {"uv": [14, 0, 15, 1], "texture": "#layer0"},
+        "east": {"uv": [14, 0, 14.5, 1], "texture": "#layer0"},
+        "south": {"uv": [14, 0, 15, 1], "texture": "#layer0"},
+        "west": {"uv": [14, 0, 14.5, 1], "texture": "#layer0"},
+        "down": {"uv": [14, 0, 15, 0.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "antenna_stub",
+      "from": [7.5, 9, 7],
+      "to": [8.5, 11, 8],
+      "faces": {
+        "north": {"uv": [13, 1, 14, 3], "texture": "#layer0"},
+        "east": {"uv": [13, 1, 14, 3], "texture": "#layer0"},
+        "south": {"uv": [13, 1, 14, 3], "texture": "#layer0"},
+        "west": {"uv": [13, 1, 14, 3], "texture": "#layer0"},
+        "up": {"uv": [13, 1, 14, 2], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "side_port",
+      "from": [10, 5, 7],
+      "to": [10.5, 6.5, 9],
+      "faces": {
+        "north": {"uv": [13, 3, 13.5, 4.5], "texture": "#layer0"},
+        "east": {"uv": [13, 3, 15, 4.5], "texture": "#layer0"},
+        "south": {"uv": [13, 3, 13.5, 4.5], "texture": "#layer0"},
+        "up": {"uv": [13, 3, 13.5, 5], "texture": "#layer0"},
+        "down": {"uv": [13, 3, 13.5, 5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "power_button",
+      "from": [9.5, 8, 11.5],
+      "to": [10.5, 9, 12],
+      "faces": {
+        "east": {"uv": [15, 0, 15.5, 1], "texture": "#layer0"},
+        "south": {"uv": [15, 0, 16, 1], "texture": "#layer0"},
+        "west": {"uv": [15, 0, 15.5, 1], "texture": "#layer0"},
+        "up": {"uv": [15, 0, 16, 0.5], "texture": "#layer0"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, 90, 0],
+      "translation": [0, 4, 2],
+      "scale": [0.7, 0.7, 0.7]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1, 2, 0],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "gui": {
+      "rotation": [30, 45, 0],
+      "scale": [0.9, 0.9, 0.9]
+    },
+    "ground": {
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

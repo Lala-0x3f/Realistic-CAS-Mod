@@ -1,0 +1,155 @@
+{
+  "credit": "Realistic CAS Mod - Blockbench Model",
+  "parent": "minecraft:item/handheld",
+  "texture_size": [16, 16],
+  "textures": {
+    "layer0": "realistic-cas:item/radio",
+    "particle": "realistic-cas:item/radio"
+  },
+  "elements": [
+    {
+      "name": "body",
+      "from": [6.5, 2, 5.5],
+      "to": [9.5, 10, 10.5],
+      "faces": {
+        "north": {"uv": [0, 0, 3, 8], "texture": "#layer0"},
+        "east": {"uv": [0, 0, 5, 8], "texture": "#layer0"},
+        "south": {"uv": [0, 0, 3, 8], "texture": "#layer0"},
+        "west": {"uv": [0, 0, 5, 8], "texture": "#layer0"},
+        "up": {"uv": [0, 0, 3, 5], "texture": "#layer0"},
+        "down": {"uv": [0, 0, 3, 5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "antenna",
+      "from": [7.75, 10, 7.5],
+      "to": [8.25, 16, 8],
+      "faces": {
+        "north": {"uv": [3, 0, 3.5, 6], "texture": "#layer0"},
+        "east": {"uv": [3, 0, 3.5, 6], "texture": "#layer0"},
+        "south": {"uv": [3, 0, 3.5, 6], "texture": "#layer0"},
+        "west": {"uv": [3, 0, 3.5, 6], "texture": "#layer0"},
+        "up": {"uv": [3, 0, 3.5, 0.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "speaker_grille",
+      "from": [6.25, 6, 5.25],
+      "to": [6.5, 8.5, 8.25],
+      "faces": {
+        "north": {"uv": [5, 0, 5.25, 2.5], "texture": "#layer0"},
+        "east": {"uv": [5, 0, 8, 2.5], "texture": "#layer0"},
+        "south": {"uv": [5, 0, 5.25, 2.5], "texture": "#layer0"},
+        "west": {"uv": [5, 0, 8, 2.5], "texture": "#layer0"},
+        "up": {"uv": [5, 0, 5.25, 3], "texture": "#layer0"},
+        "down": {"uv": [5, 0, 5.25, 3], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "control_dial",
+      "from": [9.5, 8.5, 8],
+      "to": [10.5, 9.5, 9],
+      "faces": {
+        "north": {"uv": [8, 0, 9, 1], "texture": "#layer0"},
+        "east": {"uv": [8, 0, 9, 1], "texture": "#layer0"},
+        "south": {"uv": [8, 0, 9, 1], "texture": "#layer0"},
+        "west": {"uv": [8, 0, 9, 1], "texture": "#layer0"},
+        "up": {"uv": [8, 0, 9, 1], "texture": "#layer0"},
+        "down": {"uv": [8, 0, 9, 1], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "led_display",
+      "from": [9.5, 7, 7],
+      "to": [10, 8, 9],
+      "faces": {
+        "north": {"uv": [9, 0, 9.5, 1], "texture": "#layer0"},
+        "east": {"uv": [9, 0, 11, 1], "texture": "#layer0"},
+        "south": {"uv": [9, 0, 9.5, 1], "texture": "#layer0"},
+        "up": {"uv": [9, 0, 9.5, 2], "texture": "#layer0"},
+        "down": {"uv": [9, 0, 9.5, 2], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "ptt_button",
+      "from": [5.5, 6, 7],
+      "to": [6.5, 7, 8],
+      "faces": {
+        "north": {"uv": [11, 0, 12, 1], "texture": "#layer0"},
+        "east": {"uv": [11, 0, 12, 1], "texture": "#layer0"},
+        "south": {"uv": [11, 0, 12, 1], "texture": "#layer0"},
+        "west": {"uv": [11, 0, 12, 1], "texture": "#layer0"},
+        "up": {"uv": [11, 0, 12, 1], "texture": "#layer0"},
+        "down": {"uv": [11, 0, 12, 1], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "channel_button_1",
+      "from": [9.5, 5, 7.5],
+      "to": [10, 5.5, 8],
+      "faces": {
+        "north": {"uv": [12, 0, 12.5, 0.5], "texture": "#layer0"},
+        "east": {"uv": [12, 0, 12.5, 0.5], "texture": "#layer0"},
+        "south": {"uv": [12, 0, 12.5, 0.5], "texture": "#layer0"},
+        "up": {"uv": [12, 0, 12.5, 0.5], "texture": "#layer0"},
+        "down": {"uv": [12, 0, 12.5, 0.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "channel_button_2",
+      "from": [9.5, 4, 7.5],
+      "to": [10, 4.5, 8],
+      "faces": {
+        "north": {"uv": [12.5, 0, 13, 0.5], "texture": "#layer0"},
+        "east": {"uv": [12.5, 0, 13, 0.5], "texture": "#layer0"},
+        "south": {"uv": [12.5, 0, 13, 0.5], "texture": "#layer0"},
+        "up": {"uv": [12.5, 0, 13, 0.5], "texture": "#layer0"},
+        "down": {"uv": [12.5, 0, 13, 0.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "belt_clip",
+      "from": [9.5, 5, 9.5],
+      "to": [10.5, 8, 10],
+      "faces": {
+        "north": {"uv": [13, 0, 14, 3], "texture": "#layer0"},
+        "east": {"uv": [13, 0, 13.5, 3], "texture": "#layer0"},
+        "south": {"uv": [13, 0, 14, 3], "texture": "#layer0"},
+        "west": {"uv": [13, 0, 13.5, 3], "texture": "#layer0"},
+        "up": {"uv": [13, 0, 14, 0.5], "texture": "#layer0"},
+        "down": {"uv": [13, 0, 14, 0.5], "texture": "#layer0"}
+      }
+    },
+    {
+      "name": "mic_port",
+      "from": [7, 2, 9.5],
+      "to": [9, 3, 10],
+      "faces": {
+        "north": {"uv": [14, 0, 16, 1], "texture": "#layer0"},
+        "east": {"uv": [14, 0, 14.5, 1], "texture": "#layer0"},
+        "south": {"uv": [14, 0, 16, 1], "texture": "#layer0"},
+        "west": {"uv": [14, 0, 14.5, 1], "texture": "#layer0"},
+        "down": {"uv": [14, 0, 16, 0.5], "texture": "#layer0"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, 90, 0],
+      "translation": [0, 4, 2],
+      "scale": [0.7, 0.7, 0.7]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1, 2, 0],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "gui": {
+      "rotation": [30, 45, 0],
+      "scale": [0.9, 0.9, 0.9]
+    },
+    "ground": {
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}
